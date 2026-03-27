@@ -2,5 +2,5 @@ import "foo";
 import "bar";
 
 export default function Page() {
-  return <div>Hello</div>;
+  return <div>hello world</div>;
 }
