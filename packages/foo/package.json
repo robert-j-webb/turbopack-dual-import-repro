@@ -1,0 +1,10 @@
+{
+  "name": "foo",
+  "version": "1.0.0",
+  "main": "./foo.cjs",
+  "module": "./foo.mjs",
+  "exports": {
+    "import": "./foo.mjs",
+    "require": "./foo.cjs"
+  }
+}

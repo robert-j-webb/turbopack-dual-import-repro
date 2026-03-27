@@ -9,6 +9,8 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "bar": "link:packages/bar",
+    "foo": "link:packages/foo",
     "next": "canary",
     "react": "19.2.4",
     "react-dom": "19.2.4"
