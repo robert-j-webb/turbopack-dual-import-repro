@@ -1,6 +1,8 @@
-import "foo";
-import "bar";
+import { runCode } from "foo";
+import bar from "bar";
 
 export default function Page() {
-  return <div>hello world</div>;
+  bar.runCode("from page.tsx");
+  runCode("from page.tsx");
+  return <h1>Hello, Next.js!</h1>;
 }

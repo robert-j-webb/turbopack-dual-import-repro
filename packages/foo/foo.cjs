@@ -1,5 +1,3 @@
-console.log("Loaded FOO (CJS)");
-function runCode() {
-  console.log("running foo.cjs");
-}
-module.exports = { runCode, type: "cjs" };
+exports.runCode = function (append) {
+  console.log("running foo.cjs ", append);
+};

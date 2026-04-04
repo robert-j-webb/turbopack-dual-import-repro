@@ -1,5 +1,3 @@
-console.log("Loaded FOO (ESM)");
-export function runCode() {
-  console.log("running foo.mjs");
+export function runCode(append) {
+  console.log("running foo.mjs ", append);
 }
-export const type = "esm";

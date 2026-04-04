@@ -5,7 +5,7 @@ import { useEffect } from "react";
 
 export function ClientSide() {
   useEffect(() => {
-    bar.default();
+    bar.runCode();
   });
   return <>ClientSide</>;
 }
