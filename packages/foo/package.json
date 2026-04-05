@@ -4,6 +4,7 @@
   "main": "./foo.cjs",
   "module": "./foo.mjs",
   "exports": {
+    "module": "./foo.esm.js",
     "import": "./foo.mjs",
     "require": "./foo.cjs"
   }
